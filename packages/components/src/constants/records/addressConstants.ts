@@ -13,6 +13,9 @@ import {
 } from "viem/chains";
 import { IconName } from "@/components";
 
+// Not imported from viem: the oldest viem the peer range allows has no `robinhood`.
+const ROBINHOOD_CHAIN_ID = 4663;
+
 export interface SupportedEnsAddress {
   validateFunc?: (value: string) => boolean;
   isEMV?: boolean;
@@ -121,6 +124,15 @@ export const supportedAddresses: SupportedEnsAddress[] = [
     coinType: convertEVMChainIdToCoinType(zora.id),
     chainId: zora.id,
     chainName: "zora",
+    validateFunc: isValidEmvAddress,
+    placeholder: "0x1D8...c19f8",
+  },
+  {
+    isEMV: true,
+    label: "Robinhood Chain",
+    coinType: convertEVMChainIdToCoinType(ROBINHOOD_CHAIN_ID),
+    chainId: ROBINHOOD_CHAIN_ID,
+    chainName: "robinhood",
     validateFunc: isValidEmvAddress,
     placeholder: "0x1D8...c19f8",
   },

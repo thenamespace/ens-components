@@ -584,7 +584,8 @@ type ChainName =
   | "op"      // Optimism
   | "sol"     // Solana
   | "zora"    // Zora
-  | "celo";   // Celo
+  | "celo"    // Celo
+  | "robinhood"; // Robinhood Chain
 
 // ENS Listing (used by SubnameMintForm internally)
 interface NameListing {

@@ -179,7 +179,7 @@ components:
             properties:
               chain:
                 type: string
-                enum: [eth, arb, base, bitcoin, matic, op, sol, zora, celo]
+                enum: [eth, arb, base, bitcoin, matic, op, sol, zora, celo, robinhood]
               value:
                 type: string
         texts:

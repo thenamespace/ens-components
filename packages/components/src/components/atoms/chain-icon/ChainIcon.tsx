@@ -10,6 +10,7 @@ import { OpSvg } from "./icons/OpSvg";
 import { SolSvg } from "./icons/SolSvg";
 import { ZoraSvg } from "./icons/ZoraSvg";
 import { CeloSvg } from "./icons/CeloSvg";
+import { RobinhoodSvg } from "./icons/RobinhoodSvg";
 
 interface ChainIconProps extends React.SVGProps<SVGSVGElement> {
   chain: ChainName;
@@ -42,6 +43,8 @@ export const ChainIcon: React.FC<ChainIconProps> = ({
         return <ZoraSvg size={size} {...props} />;
       case "celo":
         return <CeloSvg size={size} {...props} />;
+      case "robinhood":
+        return <RobinhoodSvg size={size} {...props} />;
       default:
         return null;
     }
