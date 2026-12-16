@@ -54,8 +54,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@thenamespace/offchain-manager':
-        specifier: ^1.0.13
-        version: 1.0.13
+        specifier: ^1.2.0
+        version: 1.2.0
       lucide-react:
         specifier: ^0.511.0
         version: 0.511.0(react@18.3.1)
@@ -167,8 +167,8 @@ importers:
         specifier: ^1.1.1
         version: 1.1.1(bufferutil@4.1.0)(utf-8-validate@5.0.10)(zod@3.25.76)
       '@thenamespace/offchain-manager':
-        specifier: ^1.0.13
-        version: 1.0.13
+        specifier: ^1.2.0
+        version: 1.2.0
       bootstrap:
         specifier: ^5.3.0
         version: 5.3.8(@popperjs/core@2.11.8)
@@ -1725,8 +1725,8 @@ packages:
   '@thenamespace/mint-manager@1.1.1':
     resolution: {integrity: sha512-nUpbUdXb22H2BZEmXCYQgP9qihgD0ugfue9caKLeCptt/XwWaRycQ0rw+LAPnL5P3PuPcrnRekkN5+76sL7EnQ==}
 
-  '@thenamespace/offchain-manager@1.0.13':
-    resolution: {integrity: sha512-1IClGbw5zZ2GCluLsK1+B6sol13E8uRrqYmEIADhblo8mv1Gfeg/GeLH4q87Xy9W4wVEZOLgZr72T0xTWhdTmA==}
+  '@thenamespace/offchain-manager@1.2.0':
+    resolution: {integrity: sha512-4hzrJn/I4iKe8rTXF9dRYSry1li0PtEKOVn2FYbk0gq/AkxGpSOXEwkBqkeXXzkEYvRNakGt7x9MpKqT4cybtg==}
     engines: {node: '>=16.0.0'}
 
   '@trysound/sax@0.2.0':
@@ -7000,7 +7000,7 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@thenamespace/offchain-manager@1.0.13':
+  '@thenamespace/offchain-manager@1.2.0':
     dependencies:
       axios: 1.13.5
     transitivePeerDependencies:
